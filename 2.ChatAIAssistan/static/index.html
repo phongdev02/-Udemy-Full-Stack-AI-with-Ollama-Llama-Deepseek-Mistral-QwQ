@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <title>AI Chat Assistant</title>
+  </head>
+  <body>
+    <div class="chat-wrapper">
+      <div class="chat-header">
+        <h1>AI Chat Assistant</h1>
+        <p>Powered by Mistral</p>
+      </div>
+
+      <div class="chat-container" id="chatContainer">
+        <div class="message bot-message">
+          <div class="message-content">
+            Hello! I'm your AI assistant. How can I help you today?
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Type your message here..."
+          class="chat-input"
+          autocomplete="off"
+        />
+        <button id="sendBtn" class="send-button">Send</button>
+      </div>
+    </div>
+    <!-- <script>
+      const chatContainer = document.getElementById("chatContainer");
+      const sendBtn = document.getElementById("sendBtn");
+
+      sendBtn.addEventListener("click", async () => {
+        const message = "hello world!".trim();
+        const response = await fetch(
+          `/chat?prompt=${encodeURIComponent(message)}`,
+          {
+            method: "POST",
+          },
+        );
+        const data = await response.json();
+        console.log(data.response);
+      });
+    </script> -->
+    <script src="/static/script.js"></script>
+  </body>
+</html>
